@@ -1,0 +1,163 @@
+[
+  {
+    "id": "q0",
+    "question": "State a key feature of LyraVision.",
+    "answers": [
+      "lyravision",
+      "tiny",
+      "vision",
+      "model",
+      "package",
+      "edge"
+    ]
+  },
+  {
+    "id": "q1",
+    "question": "State a key feature of LyraVision.",
+    "answers": [
+      "provides",
+      "on-device",
+      "object",
+      "detection",
+      "five",
+      "classes"
+    ]
+  },
+  {
+    "id": "q2",
+    "question": "To what precision are the models quantized in LyraVision?",
+    "answers": [
+      "INT8",
+      "int8"
+    ]
+  },
+  {
+    "id": "q3",
+    "question": "State a key feature of LyraVision.",
+    "answers": [
+      "pipeline",
+      "includes",
+      "frame",
+      "differencing",
+      "reduce",
+      "false"
+    ]
+  },
+  {
+    "id": "q4",
+    "question": "State a key feature of LyraVision.",
+    "answers": [
+      "lyravision",
+      "export",
+      "detections",
+      "coco",
+      "json",
+      "format"
+    ]
+  },
+  {
+    "id": "q5",
+    "question": "State a key feature of VulcanGraph.",
+    "answers": [
+      "vulcangraph",
+      "property",
+      "graph",
+      "database",
+      "with",
+      "gremlin-like"
+    ]
+  },
+  {
+    "id": "q6",
+    "question": "State a key feature of VulcanGraph.",
+    "answers": [
+      "supports",
+      "acid",
+      "transactions",
+      "with",
+      "snapshot",
+      "isolation"
+    ]
+  },
+  {
+    "id": "q7",
+    "question": "State a key feature of VulcanGraph.",
+    "answers": [
+      "indexes",
+      "created",
+      "label",
+      "property"
+    ]
+  },
+  {
+    "id": "q8",
+    "question": "State a key feature of VulcanGraph.",
+    "answers": [
+      "bulk",
+      "loads",
+      "stream",
+      "with",
+      "vgraph",
+      "load"
+    ]
+  },
+  {
+    "id": "q9",
+    "question": "What is the default port for VulcanGraph?",
+    "answers": [
+      "7787",
+      "port 7787"
+    ]
+  },
+  {
+    "id": "q10",
+    "question": "State a key feature of QuasarMQ.",
+    "answers": [
+      "quasarmq",
+      "message",
+      "broker",
+      "optimized",
+      "telemetry"
+    ]
+  },
+  {
+    "id": "q11",
+    "question": "State a key feature of QuasarMQ.",
+    "answers": [
+      "implements",
+      "topic-based",
+      "publish/subscribe",
+      "model"
+    ]
+  },
+  {
+    "id": "q12",
+    "question": "State a key feature of QuasarMQ.",
+    "answers": [
+      "persistence",
+      "layer",
+      "based",
+      "append-only"
+    ]
+  },
+  {
+    "id": "q13",
+    "question": "What QoS levels does QuasarMQ support?",
+    "answers": [
+      "0, 1, 2",
+      "0 1 2",
+      "0-2"
+    ]
+  },
+  {
+    "id": "q14",
+    "question": "State a key feature of QuasarMQ.",
+    "answers": [
+      "command",
+      "view",
+      "topics",
+      "quasarmq",
+      "list"
+    ]
+  }
+]

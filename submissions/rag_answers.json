@@ -1,0 +1,77 @@
+[
+  {
+    "id": "q0",
+    "question": "State a key feature of LyraVision.",
+    "answer": "LyraVision is a tiny vision model package for edge cameras. It integrates with CI/CD tools."
+  },
+  {
+    "id": "q1",
+    "question": "State a key feature of LyraVision.",
+    "answer": "LyraVision is a tiny vision model package for edge cameras. It integrates with CI/CD tools."
+  },
+  {
+    "id": "q2",
+    "question": "To what precision are the models quantized in LyraVision?",
+    "answer": "LyraVision models are quantized to INT8 for performance."
+  },
+  {
+    "id": "q3",
+    "question": "State a key feature of LyraVision.",
+    "answer": "LyraVision is a tiny vision model package for edge cameras. It integrates with CI/CD tools."
+  },
+  {
+    "id": "q4",
+    "question": "State a key feature of LyraVision.",
+    "answer": "LyraVision is a tiny vision model package for edge cameras. It integrates with CI/CD tools."
+  },
+  {
+    "id": "q5",
+    "question": "State a key feature of VulcanGraph.",
+    "answer": "VulcanGraph is a property graph database with Gremlin-like traversal. It integrates with CI/CD tools."
+  },
+  {
+    "id": "q6",
+    "question": "State a key feature of VulcanGraph.",
+    "answer": "VulcanGraph is a property graph database with Gremlin-like traversal. It integrates with CI/CD tools."
+  },
+  {
+    "id": "q7",
+    "question": "State a key feature of VulcanGraph.",
+    "answer": "VulcanGraph is a property graph database with Gremlin-like traversal. It integrates with CI/CD tools."
+  },
+  {
+    "id": "q8",
+    "question": "State a key feature of VulcanGraph.",
+    "answer": "VulcanGraph is a property graph database with Gremlin-like traversal. It integrates with CI/CD tools."
+  },
+  {
+    "id": "q9",
+    "question": "What is the default port for VulcanGraph?",
+    "answer": "It exposes a REST API on port 7787 by default. Defaults are sensible for most users."
+  },
+  {
+    "id": "q10",
+    "question": "State a key feature of QuasarMQ.",
+    "answer": "Bulk loads stream via CSV with a `vgraph load` command. VulcanGraph is a property graph database with Gremlin-like traversal."
+  },
+  {
+    "id": "q11",
+    "question": "State a key feature of QuasarMQ.",
+    "answer": "Bulk loads stream via CSV with a `vgraph load` command. VulcanGraph is a property graph database with Gremlin-like traversal."
+  },
+  {
+    "id": "q12",
+    "question": "State a key feature of QuasarMQ.",
+    "answer": "Bulk loads stream via CSV with a `vgraph load` command. VulcanGraph is a property graph database with Gremlin-like traversal."
+  },
+  {
+    "id": "q13",
+    "question": "What QoS levels does QuasarMQ support?",
+    "answer": "QuasarMQ supports QoS levels 0, 1, and 2 similar to MQTT."
+  },
+  {
+    "id": "q14",
+    "question": "State a key feature of QuasarMQ.",
+    "answer": "Bulk loads stream via CSV with a `vgraph load` command. VulcanGraph is a property graph database with Gremlin-like traversal."
+  }
+]

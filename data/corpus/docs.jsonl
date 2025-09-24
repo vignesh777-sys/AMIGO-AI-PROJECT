@@ -1,0 +1,19 @@
+{"id": "d0", "title": "Lyra Vision", "text": "LyraVision can export detections in COCO JSON format."}
+{"id": "d1", "title": "LyraV", "text": "LyraVision models are quantized to INT8 for performance."}
+{"id": "d2", "title": "LyraV", "text": "The pipeline includes frame differencing to reduce false positives. It provides on-device object detection for five classes by default."}
+{"id": "d3", "title": "LyraVision", "text": "LyraVision is a tiny vision model package for edge cameras. It integrates with CI/CD tools."}
+{"id": "d4", "title": "LyraVision", "text": "LyraVision release notes mention minor UI tweaks and logging improvements."}
+{"id": "d5", "title": "LyraV", "text": "LyraV release notes mention minor UI tweaks and logging improvements."}
+{"id": "d6", "title": "LyraV", "text": "LyraV release notes mention minor UI tweaks and logging improvements."}
+{"id": "d7", "title": "LyraVision", "text": "Users on forums discussed LyraVision tutorials and workshop schedules."}
+{"id": "d8", "title": "VulcanGraph", "text": "It exposes a REST API on port 7787 by default. Defaults are sensible for most users."}
+{"id": "d9", "title": "VulcanGraph", "text": "Indexes can be created per label and property. Bulk loads stream via CSV with a `vgraph load` command. VulcanGraph is a property graph database with Gremlin-like traversal. It integrates with CI/CD tools."}
+{"id": "d10", "title": "VulcanGraph", "text": "It supports ACID transactions with snapshot isolation. It integrates with CI/CD tools."}
+{"id": "d11", "title": "VulcanGraph", "text": "Users on forums discussed VulcanGraph tutorials and workshop schedules."}
+{"id": "d12", "title": "VulcanGraph", "text": "VulcanGraph release notes mention minor UI tweaks and logging improvements."}
+{"id": "d13", "title": "VulcanGraph", "text": "VulcanGraph community survey results will be published next quarter."}
+{"id": "d14", "title": "VulcanGraph", "text": "VulcanGraph release notes mention minor UI tweaks and logging improvements."}
+{"id": "d15", "title": "QuasarMQ", "text": "The CLI command to view topics is `quasarmq topics list`."}
+{"id": "d16", "title": "QuasarMQ", "text": "The persistence layer is based on an append-only log. It implements a topic-based publish/subscribe model."}
+{"id": "d17", "title": "QuasarMQ", "text": "QuasarMQ is a message broker optimized for IoT telemetry. QuasarMQ supports QoS levels 0, 1, and 2 similar to MQTT."}
+{"id": "d18", "title": "QuasarMQ", "text": "QuasarMQ community survey results will be published next quarter."}
